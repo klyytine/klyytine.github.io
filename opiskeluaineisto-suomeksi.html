@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tekoäly mentori | Kalle Lyytinen, dipl.ins.</title>
+<title>Tekoäly mentori | Kalle Lyytinen, dipl.ins., restonomi (yamk)</title>
 <meta name="description" content="Tee Gemini Notebookista suomenkielinen opettaja Clauden ja ChatGPT:n avulla. Vaiheet ja kopioitavat kehotteet.">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -16,7 +16,7 @@
     <a href="./en/opiskeluaineisto-suomeksi.html" class="" hreflang="en">ENG</a>
   </nav>
   <div class="identity">
-    <a href="./index.html" class="name">Kalle Lyytinen, dipl.ins.</a>
+    <a href="./index.html" class="name">Kalle Lyytinen, dipl.ins., restonomi (yamk)</a>
     <span class="tagline">Innovaatiojohtaminen ja datatekniikka, Itä-Suomen yliopisto</span>
   </div>
 </header>
@@ -27,25 +27,25 @@
     <details class="mobile-menu" id="menu" open>
       <summary>Valikko</summary>
       <nav class="tree">
-<ul><li><a href="./index.html">Etusivu</a><ul class="children"><li><a href="./esittely.html">Esittely</a></li></ul></li><li><a href="./cv.html">CV</a></li><li><a href="./projects.html">Projektit</a><ul class="children"><li><a href="./lumet.html">UEF LUMET 2026 Päivän julisteeni</a></li><li><a href="./opiskeluaineisto-suomeksi.html" class="current">Tein MIT AI kurssin Tuutorin</a></li><li><a href="./muistipaikka.html">Tein äpin muistiinpanoille</a></li></ul></li><li><a href="./about.html">Minusta</a></li></ul>
+<ul><li><a href="./index.html">Etusivu</a></li><li><a href="./cv.html">CV</a></li><li><a href="./projects.html">Projektit</a><ul class="children"><li><a href="https://kallelyytinen.fi/kuopio-web/">Kuopion ilmoitustaulu</a></li><li><a href="./lumet.html">UEF LUMET 2026 Day Poster</a></li><li><a href="./opiskeluaineisto-suomeksi.html" class="current">Tein MIT AI kurssin Tuutorin</a></li><li><a href="./muistipaikka.html">Tein SaaS apin</a></li></ul></li><li><a href="./about.html">Minusta</a></li></ul>
       </nav>
     </details>
   </aside>
 
   <main class="col-main">
 <h1 id="oma-opettaja-gemini-notebookiin-clauden-avulla">Oma opettaja Gemini Notebookiin Clauden avulla</h1>
-<p>Gemini Notebook (entinen NotebookLM) on Googlen palvelu, joka vastaa kysymyksiin vain niistä lähteistä, jotka annat sille. Sitä voi soveltaa tekoälyopettajana varauksin. Se ei keksi omiaan, vaan opettaa sen, mitä kirjassa tai videolla kerrotaan. Tärkeintä on se, että käyttää vain lähteitä, joita oikeasti SAA käyttää.</p>
-<p>Oletuksena muistikirja vastaa englanniksi ja pitkästi. Tässä ohjeessa teet siitä suomenkielisen opettajan, joka selittää yhden asian kerrallaan ja kysyy sinulta välillä. Claude kirjoittaa opettajalle ohjeen. ChatGPT tarkistaa muistikirjan tekemän opiskelumateriaalin suomen. Osassa 2 Claude myös kuulustelee sinua ja pitää kirjaa siitä, mitä pitää kerrata.</p>
+<p>Gemini NotebookLM on Googlen palvelu, joka vastaa kysymyksiin vain niistä lähteistä, jotka annat sille. Sitä voi soveltaa tekoälyopettajana varauksin. Se ei keksi omiaan, vaan opettaa sen, mitä kirjassa tai videolla kerrotaan. Toisaalta NotebookLM taustalla oleva kielimalli ei tarjoa sellaista pohdiskelevaa synteesiä kuin esimerkiksi Claude. Molempien vahvuudet voi yhdistää. Tärkeintä on se, että käyttää vain lähteitä, joita oikeasti SAA käyttää. </p>
+<p>Oletuksena muistikirja vastaa englanniksi. Tässä ohjeessa teet siitä suomenkielisen opettajan, joka selittää yhden asian kerrallaan ja kysyy sinulta välillä. Claude kirjoittaa opettajalle ohjeen. ChatGPT tarkistaa muistikirjan tekemän opiskelumateriaalin suomen. Osassa 2 Claude myös kuulustelee sinua ja pitää kirjaa siitä, mitä pitää kerrata.</p>
 <p><strong>Esimerkkinä on MIT:n kurssi How to AI (Almost) Anything.</strong> Muistikirjaan lisättiin 12 luentovideota. Samat vaiheet toimivat kirjoille, artikkeleille ja omille muistiinpanoille.</p>
 <p><img alt="MIT Opettaja -muistikirja: vasemmalla 12 luentovideota lähteinä, keskellä opettajan ensimmäinen viesti." src="./assets/img/opettaja-muistikirja.jpg" /></p>
 <h2 id="miksi-gemini-notebook">Miksi Gemini Notebook?</h2>
-<p>Kielimallit kuten Claude ja ChatGPT kirjoittavat parempaa suomea. Gemini Notebookilla on kolme asiaa, joita Claudella tai CGPT:llä ei ole:</p>
+<p>Kielimallit kuten Claude ja ChatGPT toimivat toki opettajina komennosta (promptista) . Gemini Notebookilla on kolme asiaa, joita Claudella tai CGPT:llä ei ole oletusarvoisesti:</p>
 <ul>
 <li><strong>Lähteet linkistä.</strong> YouTube-linkki riittää, muistikirja lukee tekstityksen itse. Lähteet pysyvät muistikirjassa, joten jokainen keskustelu alkaa niistä.</li>
 <li><strong>Lähdeviitteet.</strong> Jokainen vastaus näyttää kohdan, josta tieto on peräisin.</li>
-<li><strong>Ääni ja video.</strong> Studio tekee aineistosta äänikoosteen, videon, käsitekartan, kertauskortit ja testin. Vastaustyylin tonaalisuus kannattaa muuttaa. Lähtökohtaisesti systeemi tuottaa tekopirteää jenkkihumppaa.</li>
+<li><strong>Ääni ja video.</strong> Notebookin Studio- ominaisuus tekee lähdeaineistosta esimerkiksi  podcastin, videon, infograafin, mind mapin, diaesityksen, kertauskortit (Flash Cards) ja testin (Quiz). Vastaustyylin tonaalisuus kannattaa muuttaa. Lähtökohtaisesti systeemi tuottaa tekopirteää jenkkihumppaa.</li>
 </ul>
-<p>Lisäksi palvelu on ilmainen Google-tilillä. Muistikirjan voi jakaa muille.</p>
+<p>Palvelu on ilmainen Google-tilillä, mutta ilmaisen tilin lähdemäärä on rajoitettu (50). Muistikirjan voi jakaa muille.</p>
 <p>Tässä ohjeessa kumpaakin käytetään siihen, missä se on parempi. Gemini Notebook hoitaa lähteet ja median, Claude ja ChatGPT kielen ja opetustavan. Jos aineistona on vain muutama PDF, pelkkä Claude-projekti riittää.</p>
 <h2 id="mita-tarvitset">Mitä tarvitset</h2>
 <p><strong>Osa 1</strong> (selaimessa, noin 40 minuuttia):</p>
@@ -273,7 +273,7 @@ Lisää kehotteeseen <em>Kysymys ei saa sisältää vastausta</em>. Muistikirja 
 <ul>
 <li><a href="https://support.google.com/gemininotebook/">Gemini Notebook -ohje</a>: lähteet, kieliasetus ja keskustelun asetukset.</li>
 <li><a href="https://github.com/teng-lin/notebooklm-py">notebooklm-py</a>: komentorivityökalu, jolla Claude käyttää muistikirjaa.</li>
-<li><a href="https://www.learnwithmeai.com/p/ive-built-my-ai-tutor-with-claude">Gencay: I Built an AI Tutor with NotebookLM &amp; Claude</a>: idea kuulustelevasta opettajasta.</li>
+<li></li>
 <li><a href="https://www.learnwithmeai.com/p/notebooklm-beginners-guide">Gencay: NotebookLM Beginner's Guide</a>: Studion tuotokset.</li>
 <li><a href="https://ocw.mit.edu/courses/mas-s60-how-to-ai-almost-anything-spring-2025/">MIT: How to AI (Almost) Anything</a>: esimerkin lähdeaineisto.</li>
 </ul>
@@ -296,7 +296,7 @@ Lisää kehotteeseen <em>Kysymys ei saa sisältää vastausta</em>. Muistikirja 
   </div>
   <div class="legal">
 <a href="./privacy.html">Tietosuoja</a>
-    <span class="updated">Paivitetty 2026-11-05</span>
+    <span class="updated">Paivitetty 2026-11-27</span>
   </div>
 </footer>
 
